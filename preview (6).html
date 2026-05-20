@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Extracurricular 2.000</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#071326;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px;
+      background:
+      linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+      url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+    }
+
+    .hero{
+      max-width:1200px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .hero h1{
+      font-size:75px;
+      line-height:1;
+      color:#FFD700;
+      margin-bottom:20px;
+    }
+
+    .hero h2{
+      font-size:32px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:30px;
+      color:#ddd;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#FFD700;
+      color:#071326;
+      font-weight:bold;
+      text-decoration:none;
+      border-radius:10px;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .title h2{
+      font-size:42px;
+      color:#FFD700;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#0d1f3b;
+      padding:30px;
+      border-radius:20px;
+      transition:.3s;
+      border:1px solid rgba(255,255,255,.1);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      color:#FFD700;
+      margin-bottom:15px;
+    }
+
+    .steps{
+      display:grid;
+      gap:25px;
+    }
+
+    .step{
+      background:#0d1f3b;
+      padding:25px;
+      border-left:6px solid #FFD700;
+      border-radius:10px;
+    }
+
+    .video-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .video-card{
+      background:#0d1f3b;
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .video-card iframe{
+      width:100%;
+      height:220px;
+    }
+
+    .video-content{
+      padding:20px;
+    }
+
+    .video-content h3{
+      color:#FFD700;
+      margin-bottom:10px;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:25px;
+      text-align:center;
+    }
+
+    .stat{
+      background:#0d1f3b;
+      padding:40px 20px;
+      border-radius:20px;
+    }
+
+    .stat h3{
+      font-size:50px;
+      color:#FFD700;
+    }
+
+    footer{
+      background:#020812;
+      padding:40px;
+      text-align:center;
+    }
+
+    footer p{
+      color:#aaa;
+    }
+
+    @media(max-width:900px){
+
+      .hero{
+        grid-template-columns:1fr;
+      }
+
+      .hero h1{
+        font-size:55px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="hero">
+
+    <div>
+      <h1>EXTRACURRICULAR 2.000</h1>
+
+      <h2>Pesquisa Científica Internacional</h2>
+
+      <p>
+        Do zero à aprovação internacional.
+        Aprenda a construir um currículo competitivo,
+        conquistar oportunidades acadêmicas e entrar
+        nas melhores universidades do mundo.
+      </p>
+
+      <a href="#curso" class="btn">COMEÇAR AGORA</a>
+    </div>
+
+    <div>
+      <img
+      src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1974&auto=format&fit=crop"
+      width="100%"
+      style="border-radius:25px;">
+    </div>
+
+  </div>
+
+</header>
+
+<section id="curso">
+
+  <div class="title">
+    <h2>O QUE VOCÊ VAI APRENDER</h2>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Currículo Internacional</h3>
+      <p>
+        Aprenda a criar um currículo acadêmico forte
+        para universidades internacionais.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Cover Letter</h3>
+      <p>
+        Crie cartas de apresentação profissionais
+        para professores e laboratórios.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Pesquisa Científica</h3>
+      <p>
+        Descubra como participar de projetos científicos
+        e publicações acadêmicas.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Networking</h3>
+      <p>
+        Estratégias para contato com universidades
+        e pesquisadores internacionais.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Mentoria</h3>
+      <p>
+        Acompanhamento completo do início até
+        sua aprovação.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Oportunidades Reais</h3>
+      <p>
+        Summer Jobs, bolsas, iniciação científica,
+        intercâmbios e muito mais.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="title">
+    <h2>PASSO A PASSO</h2>
+  </div>
+
+  <div class="steps">
+
+    <div class="step">
+      <h3>1. Construção do Perfil</h3>
+      <p>
+        Descubra como criar um perfil acadêmico forte
+        mesmo começando do zero.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>2. Organização de Extracurriculares</h3>
+      <p>
+        Aprenda quais atividades realmente fazem diferença
+        para universidades internacionais.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>3. Contato com Professores</h3>
+      <p>
+        Modelos prontos de e-mails e estratégias para
+        conseguir respostas.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>4. Aplicações Internacionais</h3>
+      <p>
+        Como enviar candidaturas para programas de pesquisa
+        e summer jobs.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>5. Aprovação</h3>
+      <p>
+        Preparação para entrevistas e seleção internacional.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="title">
+    <h2>VIDEOAULAS IA</h2>
+  </div>
+
+  <div class="video-grid">
+
+    <div class="video-card">
+
+      <iframe
+      src="https://www.youtube.com/embed/ysz5S6PUM-U"
+      title="Video"
+      frameborder="0"
+      allowfullscreen>
+      </iframe>
+
+      <div class="video-content">
+        <h3>Aula 1 — Como começar do zero</h3>
+        <p>
+          Estratégias iniciais para construir currículo
+          acadêmico internacional.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe
+      src="https://www.youtube.com/embed/jNQXAC9IVRw"
+      title="Video"
+      frameborder="0"
+      allowfullscreen>
+      </iframe>
+
+      <div class="video-content">
+        <h3>Aula 2 — Pesquisa Científica</h3>
+        <p>
+          Aprenda como entrar em laboratórios e projetos.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe
+      src="https://www.youtube.com/embed/tgbNymZ7vqY"
+      title="Video"
+      frameborder="0"
+      allowfullscreen>
+      </iframe>
+
+      <div class="video-content">
+        <h3>Aula 3 — Aprovação Internacional</h3>
+        <p>
+          Como conquistar oportunidades reais fora do país.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="title">
+    <h2>NOSSOS RESULTADOS</h2>
+  </div>
+
+  <div class="stats">
+
+    <div class="stat">
+      <h3>2.000+</h3>
+      <p>E-mails enviados</p>
+    </div>
+
+    <div class="stat">
+      <h3>100+</h3>
+      <p>Alunos mentorados</p>
+    </div>
+
+    <div class="stat">
+      <h3>15+</h3>
+      <p>Países alcançados</p>
+    </div>
+
+    <div class="stat">
+      <h3>24h</h3>
+      <p>Comunidade ativa</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="title">
+    <h2>GARANTA SUA VAGA</h2>
+  </div>
+
+  <div style="text-align:center;">
+    <p style="font-size:22px; margin-bottom:30px;">
+      Faça parte da nova geração de estudantes
+      preparados para oportunidades internacionais.
+    </p>
+
+    <a href="#" class="btn">
+      ENTRAR NO CURSO
+    </a>
+  </div>
+
+</section>
+
+<footer>
+
+  <h2 style="color:#FFD700; margin-bottom:10px;">
+    EXTRACURRICULAR 2.000
+  </h2>
+
+  <p>
+    Pesquisa Científica Internacional • Mentoria • Aprovação Internacional
+  </p>
+
+</footer>
+
+</body>
+</html>
